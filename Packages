@@ -116,3 +116,16 @@ Size: 1694744
 MD5sum: 5b61bde8834f8e170d0208711d88bafd
 SHA1: 666698288599a382fefa2ffb02608cf8431e952f
 SHA256: cf6c8d371e587b484f582d0df8dd77c08b4d65c2384dc213fe1a9984062ce741
+
+Package: org.fembabe.activationtest
+Name: FemBabe Activation Test
+Version: 4.0.1
+Architecture: iphoneos-arm64e
+Maintainer: FemBabe
+Section: Applications
+Description: Standalone offline one-key UI smoke test
+Filename: debs/FemBabeActivationTest_4.0.1_RootHide.deb
+Size: 9308
+MD5sum: 7be92d2e58c76466c1774ef1ec38dc7d
+SHA1: 880b074ac4e7d8d0ac3b226bff40866101cc08f1
+SHA256: b728942017559fe070c44c3cf028dde0d1002b8ff521ccc0da13e913b039738b
