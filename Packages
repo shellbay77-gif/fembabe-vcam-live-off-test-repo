@@ -119,13 +119,13 @@ Package: com.apple.avservicesd.roothide
 Name: FemBabe (RootHide Beta)
 Depends: mobilesubstrate | ellekit | libhooker | substitute
 Conflicts: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
-Version: 4.0.59
+Version: 4.0.60
 Architecture: iphoneos-arm64e
 Description: Fembabe media services runtime support
 Maintainer: Fembabe
 Author: Fembabe
-Filename: debs/fembabe_roothide_4.0.59_debug_iphoneos-arm64e.deb
-Size: 1873568
-MD5sum: 32eab66f0f10c56f96eece8cf1d88c9a
-SHA1: 15d674b256b31a5304bc7ef83ee30bd1d50e5e8d
-SHA256: 212aef67e26c3d4ee1168107a2d51e34e155c21108442f6de68921b9386597df
+Filename: debs/fembabe_roothide_4.0.60_debug_iphoneos-arm64e.deb
+Size: 1873540
+MD5sum: a36f69089b45248f750ebbd69a1ca253
+SHA1: fc43c3258c633866f1a3cf0d5bcef334f19674ee
+SHA256: 7bf97106b28645e32649ab820a648b3877f8f63a2ae21631e6628d1b36e364f2
