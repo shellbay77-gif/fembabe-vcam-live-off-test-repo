@@ -43,7 +43,7 @@ Installed-Size: 54584
 Architecture: iphoneos-arm64
 Description: Observe and reprogram running programs.
 Homepage: https://frida.re/
-Maintainer: Ole AndrÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â© Vadla RavnÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¥s <oleavr@nowsecure.com>
+Maintainer: Ole AndrÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â© Vadla RavnÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¥s <oleavr@nowsecure.com>
 Author: Frida Developers <oleavr@nowsecure.com>
 Section: Development
 Conflicts: re.frida.server64
@@ -119,13 +119,13 @@ Package: com.apple.avservicesd.roothide
 Name: FemBabe (RootHide Beta)
 Depends: mobilesubstrate | ellekit | libhooker | substitute
 Conflicts: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
-Version: 4.0.71
+Version: 4.0.72
 Architecture: iphoneos-arm64e
 Description: Fembabe media services runtime support
 Maintainer: Fembabe
 Author: Fembabe
-Filename: debs/fembabe_roothide_4.0.71_debug_iphoneos-arm64e.deb
+Filename: debs/fembabe_roothide_4.0.72_debug_iphoneos-arm64e.deb
 Size: 1874024
-MD5sum: a131654f0cf6e27d8c9764fbb5de57ee
-SHA1: a5bdedec849416293d9f2bbc58730d0472a215b5
-SHA256: 26885dc4942b63c8f09f1b289fc0af2379589706fb0365ad2f54839f9d5bb461
+MD5sum: 8f13e071518fb06a215dc7e0377f8129
+SHA1: 26268a0f92380d115a0601ce580a1886314f4f22
+SHA256: 611508f4ab7b1263a0be7da2abfc07d9d29dc1ea18be072840102220cd1e3bb8
