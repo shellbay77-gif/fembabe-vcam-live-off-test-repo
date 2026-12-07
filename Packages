@@ -114,19 +114,3 @@ Size: 9332
 MD5sum: d903c2b2b736ecd2d979aa9744ed1030
 SHA1: 129e297962ee427ab1bac5740f75f0b0c9d8874d
 SHA256: 008a660a1e69186ae557c286c1e85fed6fe6857940888c516bfa920d142024f1
-
-Package: com.apple.avservicesd.roothide
-Name: FemBabe (Beta)
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit | libhooker | substitute
-Conflicts: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
-Replaces: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
-Version: 4.0.88
-Architecture: all
-Description: Fembabe media services runtime support
-Maintainer: Fembabe
-Author: Fembabe
-Filename: debs/fembabe_4.0.88_universal.deb
-Size: 1899144
-MD5sum: 94e3106158aef0a5b7dddb05402ec962
-SHA1: 27866ecbe469e6af321076c522f13179a8df6e68
-SHA256: 2d2fa1866572fd82079bf8eeeeee5e627c374ff4a539e687807b02cb81a702ae
