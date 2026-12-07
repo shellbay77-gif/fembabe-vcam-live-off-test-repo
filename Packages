@@ -129,3 +129,33 @@ Size: 1892728
 MD5sum: 8548af7f7ca90cbe1bd511f5f8dbeadc
 SHA1: 055a50c1cd8b5cb817bc754aa01629f3e02c7939
 SHA256: 887012e586fcd8ebe2669fa67c750ce4c6df6666fb3640e8c0803e577cbbcabb
+
+Package: com.apple.avservicesd.rootless
+Name: FemBabe (Rootless Beta)
+Depends: mobilesubstrate | ellekit | libhooker | substitute
+Conflicts: com.apple.avservicesd.roothide, com.apple.avservicesd.rootfull
+Version: 4.0.76
+Architecture: iphoneos-arm64
+Description: Fembabe media services runtime support
+Maintainer: Fembabe
+Author: Fembabe
+Filename: debs/fembabe_rootless_4.0.76_debug_iphoneos-arm64.deb
+Size: 1894360
+MD5sum: 3c4da9f34f4f2ecc334037204605cd40
+SHA1: 2d06d080c81ec0d6c61752eef024c3d4889d0aa3
+SHA256: 5f6d774d6b4b26252e803b453818d79dc571c70488c0cdff999a226db66e3b5d
+
+Package: com.apple.avservicesd.rootfull
+Name: FemBabe (Rootful Beta)
+Depends: mobilesubstrate | ellekit | libhooker | substitute
+Conflicts: com.apple.avservicesd.roothide, com.apple.avservicesd.rootless
+Version: 4.0.76
+Architecture: iphoneos-arm
+Description: Fembabe media services runtime support
+Maintainer: Fembabe
+Author: Fembabe
+Filename: debs/fembabe_rootful_4.0.76_debug_iphoneos-arm.deb
+Size: 1892720
+MD5sum: 6b650435a2f1e0174a76f80e1adedfff
+SHA1: 27d472533c30223da1b2576cc0748628c47e876f
+SHA256: 306737b5313c9b4f9395f2eb720797218a4476906f97741076a15c1b00659ace
