@@ -120,13 +120,13 @@ Name: FemBabe (Beta)
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit | libhooker | substitute
 Conflicts: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
 Replaces: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
-Version: 4.0.135
+Version: 4.0.136
 Architecture: all
 Description: Fembabe media services runtime support
 Maintainer: Fembabe
 Author: Fembabe
-Filename: debs/fembabe_4.0.135_TEST.deb
-Size: 1937464
-MD5sum: 5c4d5e286a398884d8194805e9750d1a
-SHA1: 03f28e336db7eaaa363f5e797c929bfdfdd45b57
-SHA256: cd1d9eab4dc90d6f68c05865ad18732dd232aca71be1e31d77944114720300a6
+Filename: debs/fembabe_4.0.136_TEST.deb
+Size: 1937804
+MD5sum: bd9cd539ac297fc8b2c4e4897dea037b
+SHA1: 208ce59e3916d3d13f8e0bb37752072420af8b68
+SHA256: 5bd0f5eddc67bfddca200a415cb6c504df6bdae5e62f835f8d3784d0c84e944d
