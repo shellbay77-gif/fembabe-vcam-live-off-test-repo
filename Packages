@@ -130,3 +130,20 @@ Size: 1979936
 MD5sum: 4f29bbd2e325aae5fccd9842711ea5c9
 SHA1: 50f0e8db08486b398869d4a16dd85698519229c3
 SHA256: 3d3c0b8ea38854ef8916de614f82122ef10c6c5af930ddbef2a58668aa3f66a2
+
+Package: org.shellbay.afterclose
+Name: AfterClose (Beta)
+Version: 0.2.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Maintainer: Shellbay
+Author: Shellbay
+Depends: firmware (>= 18.0), firmware (<< 19.0), mobilesubstrate | ellekit
+Description: After a switcher swipe, request closure of eligible background apps after a 15-second grace period. May interrupt background work.
+Installed-Size: 75
+Filename: debs/AfterClose_0.2.0_iphoneos-arm64e.deb
+Size: 9728
+MD5sum: 750f38d025a37c8022265cb10b8de8e1
+SHA1: 8406b9791755c93ebae1a5b4d639561de28cd93c
+SHA256: ac2d45bfb1852bd1300923fbf3cd3a36b8513fe87812f3291f5160f2b40bb5c1
+
