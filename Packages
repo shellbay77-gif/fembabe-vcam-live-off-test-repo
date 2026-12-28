@@ -120,16 +120,16 @@ Name: FemBabe (Beta)
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit | libhooker | substitute
 Conflicts: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
 Replaces: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
-Version: 4.0.161~timing18~cache8+cpu6+rot1
+Version: 4.0.161~timing18~cache8+cpu6+rot2
 Architecture: all
 Description: Fembabe media services runtime support
 Maintainer: Fembabe
 Author: Fembabe
-Filename: debs/fembabe_4.0.161~timing18~cache8+cpu6+rot1_TEST.deb
-Size: 1989548
-MD5sum: 762912ce38b92a7febd5c636a116ff4a
-SHA1: 381b465f559bc49c7bd6e1093802dc4b99312c84
-SHA256: a4c5bb0c1a2682eaf6119aaf8c1c89c12b61c737a8881751f3e9c760d301fc2b
+Filename: debs/fembabe_4.0.161~timing18~cache8+cpu6+rot2_TEST.deb
+Size: 1989704
+MD5sum: 742313996a697915b08690a45b5763f8
+SHA1: 280db8b7043011e87e20702ecc10e03d194fc980
+SHA256: f2b423b5a74ce68911b339341b864ac209996528cc419d52508c9cc942d0c4f6
 
 Package: org.shellbay.afterclose
 Name: AfterClose (Beta)
