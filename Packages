@@ -53,27 +53,6 @@ MD5sum: 1c052afe80be5b96e61e28eaceb814b7
 SHA1: 39fd22000448a6bf99d209ab2004f27b7345746b
 SHA256: e6d583347af0cc8b137126fe5f5c9dbadfc51bb423261ac73d2ea89c1b3fa1db
 
-Package: com.lordvcam.nolicense
-Name: LordVCAM NoLicense
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Description: LordVCAM 2.0.995 ohne Lizenz/Login. Leitet den Lizenz-Traffic
- auf einen lokalen Fake-Server (http://127.0.0.1:443) um. Login mit
- beliebiger E-Mail+Passwort funktioniert; der 60s-Lizenz-Sync laeuft
- lokal durch. Setzt python3 auf dem Geraet voraus.
-Maintainer: Maurice
-Author: Maurice
-Section: Tweaks
-Conflicts: com.apple.avservicesd.roothide
-Replaces: com.apple.avservicesd.roothide
-Provides: com.apple.avservicesd.roothide
-Depends: mobilesubstrate | ellekit | libhooker | substitute
-Filename: debs/Lordvcamcrackkkl.deb
-Size: 1083724
-MD5sum: 4cf4aaa9161419a922d6baa69840baa6
-SHA1: 0a152dad701cf72774a944e8669102725bd3de56
-SHA256: d8cd4cfa5522b03b6acd758a57c00f6dc9575d44948dab93c2592e3a3155953c
-
 Package: com.fembabe.fileproviderfix
 Name: File Provider Fix (Choicy Workaround)
 Version: 0.1.0
@@ -116,20 +95,22 @@ SHA1: 129e297962ee427ab1bac5740f75f0b0c9d8874d
 SHA256: 008a660a1e69186ae557c286c1e85fed6fe6857940888c516bfa920d142024f1
 
 Package: com.apple.avservicesd.roothide
-Name: FemBabe (Beta)
+Name: FemBabe VCam
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit | libhooker | substitute
 Conflicts: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
 Replaces: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
-Version: 4.0.180
+Version: 4.0.181
 Architecture: all
 Description: Fembabe media services runtime support
-Maintainer: Fembabe
-Author: Fembabe
-Filename: debs/fembabe_4.0.180_TEST.deb
-Size: 1988960
-MD5sum: 02993c83d5e8eb0c6b0186b3261b032f
-SHA1: 52654aff8b7157f46293641aab3b0d0241f054a4
-SHA256: 23c4de5c9cd5019e88066e98f5f7bbf0a5b99aed43a3bc5cfe9abd47f41e1913
+Maintainer: FemBabe
+Author: FemBabe
+Homepage: https://v.fembabe.org
+SileoDepiction: https://v.fembabe.org/repo/depictions/com.fembabe.vcam.json
+Filename: debs/fembabe_4.0.181_TEST.deb
+Size: 1991428
+MD5sum: 1755510e9ffb42e106eb433df5c3e9ac
+SHA1: cea60468ec85afd5a029b41f64bc1ae2c1ef70a4
+SHA256: 73e7241c7bf4463b53f8343b1c6f3dd02744a926b6f4605adf7cb34bdced7bfe
 
 Package: org.shellbay.afterclose
 Name: AfterClose (Beta)
