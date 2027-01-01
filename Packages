@@ -99,7 +99,7 @@ Name: FemBabe VCam
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit | libhooker | substitute
 Conflicts: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull, com.apple.avservicesd.roothide, com.fembabe.vcam
 Replaces: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull, com.apple.avservicesd.roothide
-Version: 4.0.189
+Version: 4.0.190
 Architecture: all
 Description: FemBabe Virtual Camera for iOS (Beta)
 Maintainer: FemBabe
@@ -108,11 +108,11 @@ Homepage: https://v.fembabe.org
 SileoDepiction: https://v.fembabe.org/repo/depictions/com.fembabe.vcam.json
 Section: Tweaks
 Installed-Size: 11073
-Filename: debs/fembabe_4.0.189_TEST.deb
-Size: 1990600
-MD5sum: aaf2ca2c4c8e7fe122a8f07ee7904e66
-SHA1: 70789c6645d92d3832df181ebc53b7c3be207fc6
-SHA256: 8b124adc4af0f2cc1daa22b929fbcc3c4c76ff939691217bd56db642003307d2
+Filename: debs/fembabe_4.0.190_TEST.deb
+Size: 1990612
+MD5sum: 3945e56d6635f94b2c5a8b763e5ec268
+SHA1: c94513f77e3910bab682696ea7b06b025f270e5a
+SHA256: f30d4cbeaa1c58ddb8cffcc93677c750b270b26bbf5d91c23a7b57ae121cec34
 
 Package: org.shellbay.afterclose
 Name: AfterClose (Beta)
