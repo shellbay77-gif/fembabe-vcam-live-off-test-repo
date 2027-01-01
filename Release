@@ -1,8 +1,8 @@
-Origin: FemBabe VCam Live-Off Test
-Label: FemBabe VCam Live-Off Test
+Origin: FemBabeCam (Beta)
+Label: FemBabeCam (Beta)
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: FemBabe v1.2.2 cross-jailbreak Sileo release-candidate testing
+Description: FemBabeCam Sileo Beta Repository

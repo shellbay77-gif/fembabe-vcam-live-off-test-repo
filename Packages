@@ -94,23 +94,25 @@ MD5sum: d903c2b2b736ecd2d979aa9744ed1030
 SHA1: 129e297962ee427ab1bac5740f75f0b0c9d8874d
 SHA256: 008a660a1e69186ae557c286c1e85fed6fe6857940888c516bfa920d142024f1
 
-Package: com.apple.avservicesd.roothide
+Package: com.fembabe.vcam.beta
 Name: FemBabe VCam
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit | libhooker | substitute
-Conflicts: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
-Replaces: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull
-Version: 4.0.186
+Conflicts: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull, com.apple.avservicesd.roothide, com.fembabe.vcam
+Replaces: com.apple.avservicesd.rootless, com.apple.avservicesd.rootfull, com.apple.avservicesd.roothide
+Version: 4.0.187
 Architecture: all
-Description: Fembabe media services runtime support
+Description: FemBabe Virtual Camera for iOS (Beta)
 Maintainer: FemBabe
 Author: FemBabe
 Homepage: https://v.fembabe.org
 SileoDepiction: https://v.fembabe.org/repo/depictions/com.fembabe.vcam.json
-Filename: debs/fembabe_4.0.186_TEST.deb
-Size: 1990264
-MD5sum: 0afacfb3ecd3b9678dc58aab2baee92a
-SHA1: f9452c28e2688ff48e7a28fd8e0071ffe957c7f0
-SHA256: 0feffe3fca54bcd556b7a12042d37c1b620ff9de2c4416f6a170d8c4fc6551ad
+Section: Tweaks
+Installed-Size: 11073
+Filename: debs/fembabe_4.0.187_TEST.deb
+Size: 1990300
+MD5sum: 7fcdf3753778d225a5b151b93115eb10
+SHA1: 213e43a19ae097afc1e0902e3ffe764ff44125ff
+SHA256: 4a1f0a6f78cffe108b6bd2a408b350204baeb72603594cbaa882403b792b4884
 
 Package: org.shellbay.afterclose
 Name: AfterClose (Beta)
